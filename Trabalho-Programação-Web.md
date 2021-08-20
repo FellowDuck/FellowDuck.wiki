@@ -13,3 +13,4 @@ O website tem como função mostrar/guiar a jogadores do jogo Stardew Vallew dic
 # 3.Descrição do website:
 ## 3.1 Visão geral:
 Logo quando entramos no site vemos a logo do jogo e logo abaixo um breve resumo da historia do jogo e as plataformas que se podem jogar e suas versões. Na esqueda da página vemos um painel interrativo com várias funções como mudanças recentes no jogo, idioma, ferramentas dentre outros...
+![imagem 1](file:///C:/Users/Cliente/Dropbox/PC/Desktop/imagem%201.png)
