@@ -1,1 +1,0 @@
-Link: https://pt.stardewvalleywiki.com/Stardew_Valley_Wiki
