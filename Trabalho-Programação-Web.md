@@ -3,7 +3,7 @@ Link: https://bruno-simon.com/
 
 O website tem como objetivo apresentar o portfólio do desenvolvedor francês Bruno Simon. Nele, são apresentados, de forma divertida, os projetos dos quais o autor desenvolveu. Para uma maior interação e descontração, o autor desenvolveu o site de forma que fosse um “game” de carro, no qual o usuário, que está acessando o site, tem a liberdade de andar pelo mapa, e contemplar os demais projetos do autor.
 
-2. Metodologia de análise:
+# 2. Metodologia de análise:
 17/08/21 às 11:16 o site foi analisado pela dupla. Logo em seguida, deu-se início ao relatório, e a elaboração dos demais tópicos.
 
 Rascunho inicial do trabalho, busca e aprendizado d markdown do github, análise do site proposto.
